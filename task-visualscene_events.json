@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Event onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "BrainVision stimulus/response marker code recorded in upstream .vmrk"
+  },
+  "value": {
+    "Description": "Raw BrainVision marker description string"
+  },
+  "marker_type": {
+    "Description": "BrainVision marker class (e.g. Stimulus, Response, Comment)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index"
+  }
+}
