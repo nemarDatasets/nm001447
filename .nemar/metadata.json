@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Draschkow, Dejan": {},
+    "Heikel, Edvard": {},
+    "Võ, Melissa L.-H.": {},
+    "Fiebach, Christian J.": {},
+    "Sassenhagen, Jona": {
+      "orcid": "0000-0002-9935-8621"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1421347",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuropsychologia.2018.09.016",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001447",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001447",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Visual-Scene and Auditory-Linguistic N400 Study: Raw BrainVision Scalp EEG Recordings",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "23.19 GB (161 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw BrainVision scalp EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to elicit N300/N400 semantic incongruity effects. The dataset comprises 80 continuous recordings (about 37.4 hours) with event markers, organized in BIDS format. It supports investigation of whether object-scene and linguistic incongruity effects rely on distinct neural processes.",
+  "methods_description": "Continuous scalp EEG was recorded with BrainVision systems at 1000 Hz using 62 or 64 channels. Each of the 40 participants completed a sentence task and a visual-scene task, yielding 80 runs and 54,673 marker events.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "N300"
+    },
+    {
+      "term": "semantic incongruity"
+    },
+    {
+      "term": "scene perception"
+    },
+    {
+      "term": "language comprehension"
+    }
+  ],
+  "source_hash": "d2657151989a23632716c93d36329bd40f75abd7c3af819fb4e80527778d7cd2"
+}
