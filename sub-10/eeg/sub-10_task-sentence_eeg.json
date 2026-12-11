@@ -1,0 +1,17 @@
+{
+  "TaskName": "sentence",
+  "TaskDescription": "Auditory-linguistic spoken sentence comprehension paradigm with semantic congruency manipulation (N400)",
+  "Manufacturer": "Brain Products",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "online reference (see companion paper)",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2099.15,
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

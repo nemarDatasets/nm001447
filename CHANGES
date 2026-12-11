@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Curated BIDS 1.9.0 raw BrainVision EEG release from Zenodo 10.5281/zenodo.1421347 (n3n4/unprocessed/): anonymized 40 participant codes to sub-01..sub-40 without crosswalk files, scrubbed BrainVision headers and New Segment timestamps, extracted .vmrk events, and generated regular-Git NeuralReport QC.
