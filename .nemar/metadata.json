@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual-Scene and Auditory-Linguistic N400 Study: Raw BrainVision Scalp EEG Recordings",
-  "description": "Raw BrainVision scalp EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to elicit N300/N400 semantic consistency effects. The dataset includes 80 continuous recordings (about 37.4 hours) with marker events, organized in BIDS format. It supports investigation of whether the N300 and N400 incongruity effects reflect different processes in object-scene and linguistic processing.",
-  "methods_description": "Continuous scalp EEG was recorded with BrainVision systems at 1000 Hz with 62 or 64 channels. Each of 40 participants completed a sentence task and a visual-scene task. Marker events were converted to BIDS events.tsv files, and the headers were anonymized.",
+  "description": "Raw BrainVision scalp EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to probe N300/N400 semantic consistency effects. The dataset contains 80 continuous recordings (about 37.4 hours) with event markers, in BIDS format. It supports investigation of whether object-scene and linguistic incongruity effects rely on different neural processes.",
+  "methods_description": "Continuous scalp EEG was recorded with BrainVision systems (62 or 64 channels, 1000 Hz sampling rate) in two tasks, sentence (auditory-linguistic) and visualscene, with one run of each per participant. Marker events were converted to BIDS events files, and recording headers were anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,6 +33,11 @@
     },
     {
       "term": "sentence comprehension"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
