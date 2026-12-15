@@ -6,11 +6,11 @@
   "Authors": [
     "Draschkow, Dejan",
     "Heikel, Edvard",
-    "Võ, Melissa L.-H.",
+    "V\u00f5, Melissa L.-H.",
     "Fiebach, Christian J.",
     "Sassenhagen, Jona"
   ],
-  "HowToAcknowledge": "Please cite Draschkow, D., Heikel, E., Võ, M. L.-H., Fiebach, C. J., & Sassenhagen, J. (2018, https://doi.org/10.1016/j.neuropsychologia.2018.09.016) and the Zenodo dataset release (https://doi.org/10.5281/zenodo.1421347).",
+  "HowToAcknowledge": "Please cite Draschkow, D., Heikel, E., V\u00f5, M. L.-H., Fiebach, C. J., & Sassenhagen, J. (2018, https://doi.org/10.1016/j.neuropsychologia.2018.09.016) and the Zenodo dataset release (https://doi.org/10.5281/zenodo.1421347).",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuropsychologia.2018.09.016",
     "https://github.com/DejanDraschkow/n3n4",
