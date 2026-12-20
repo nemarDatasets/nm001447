@@ -13,6 +13,7 @@
   "HowToAcknowledge": "Please cite Draschkow, D., Heikel, E., V\u00f5, M. L.-H., Fiebach, C. J., & Sassenhagen, J. (2018, https://doi.org/10.1016/j.neuropsychologia.2018.09.016) and the Zenodo dataset release (https://doi.org/10.5281/zenodo.1421347).",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuropsychologia.2018.09.016",
+    "https://doi.org/10.31234/osf.io/gjtda",
     "https://github.com/DejanDraschkow/n3n4",
     "https://zenodo.org/records/1421347"
   ],
@@ -23,5 +24,8 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "All participants had given informed consent according to protocols approved by the local ethics committee (Draschkow et al., 2018, Neuropsychologia, doi:10.1016/j.neuropsychologia.2018.09.016; PsyArXiv preprint doi:10.31234/osf.io/gjtda)."
+  ]
 }

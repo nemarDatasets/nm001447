@@ -1,2 +1,4 @@
+1.0.1	2026-12-20
+  - Added the PsyArXiv preprint DOI (10.31234/osf.io/gjtda) to ReferencesAndLinks; clarified the README with the 40-participant, 80-recording, 62/64-channel, 1000 Hz, and 54673-marker counts and a directory layout matching the files on disk.
 1.0.0	2026-12-15
   - Curated BIDS 1.9.0 raw BrainVision EEG release from Zenodo 10.5281/zenodo.1421347 (n3n4/unprocessed/): anonymized 40 participant codes to sub-01..sub-40 without crosswalk files, scrubbed BrainVision headers and New Segment timestamps, extracted .vmrk events, and generated regular-Git NeuralReport QC.
