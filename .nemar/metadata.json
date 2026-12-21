@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study",
-  "description": "Raw BIDS-formatted EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to probe N300/N400 semantic consistency effects. The dataset has 80 continuous BrainVision recordings (about 37 hours) sampled at 1000 Hz, with event markers for both tasks. It supports analyses of whether object-scene and linguistic incongruity effects rely on distinct neural processes.",
-  "methods_description": "Continuous scalp EEG was recorded in BrainVision format at 1000 Hz with 60-62 EEG channels plus 2 EOG channels. Each participant completed a sentence (auditory-linguistic) task and a visual-scene task. Participants gave informed consent under local ethics approval.",
+  "description": "Raw BrainVision EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to probe the N300 and N400 semantic incongruity effects. The dataset contains 80 continuous recordings (about 37 hours) at 1000 Hz with 60-62 EEG channels plus 2 EOG channels, along with event markers in BIDS format. It supports investigation of whether object-scene and linguistic semantic processing involve distinct neural processes.",
+  "methods_description": "Continuous scalp EEG was recorded with BrainVision amplifiers at 1000 Hz (62 or 64 channels including 2 EOG) while 40 participants completed a visual-scene task and an auditory sentence task. Participants were volunteers who gave informed consent under local ethics committee approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "N300"
     },
     {
-      "term": "semantic congruity"
+      "term": "semantic incongruity"
     },
     {
       "term": "scene processing"
@@ -68,7 +68,7 @@
     {
       "identifier": "10.31234/osf.io/gjtda",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,7 +86,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "b743319d6a2f1f4bc3bef2d3bbc980c4a84919026f34bfa7737aab1949ddcfae"
+  "source_hash": "2ed056032cad78749470c5dad5fee37b9be95b127fd4033bb8044ff9e32d3412"
 }
