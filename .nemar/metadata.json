@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study",
-  "description": "Raw BIDS-formatted scalp EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task, designed to compare the N300 and N400 semantic incongruity effects. The dataset includes 80 continuous BrainVision recordings (about 37 hours) with event markers, channel information, and participant metadata. It supports investigation of whether object-scene and linguistic semantic processing rely on distinct neural processes.",
-  "methods_description": "Continuous scalp EEG was recorded with BrainVision amplifiers at 1000 Hz using 62 or 64 channels, during two tasks per participant (task-sentence and task-visualscene). Data were converted to BIDS with anonymized participant identifiers and timestamps. Participants gave informed consent under local ethics committee approval.",
+  "description": "Raw BIDS-formatted EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task designed to probe N300/N400 semantic consistency effects. The dataset has 80 continuous BrainVision recordings (about 37 hours) sampled at 1000 Hz, with event markers for both tasks. It supports analyses of whether object-scene and linguistic incongruity effects rely on distinct neural processes.",
+  "methods_description": "Continuous scalp EEG was recorded in BrainVision format at 1000 Hz with 60-62 EEG channels plus 2 EOG channels. Each participant completed a sentence (auditory-linguistic) task and a visual-scene task. Participants gave informed consent under local ethics approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "term": "N300"
     },
     {
-      "term": "semantic incongruity"
+      "term": "semantic congruity"
     },
     {
       "term": "scene processing"
     },
     {
-      "term": "sentence comprehension"
+      "term": "language comprehension"
     },
     {
       "term": "Electroencephalography",
@@ -68,7 +68,7 @@
     {
       "identifier": "10.31234/osf.io/gjtda",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -88,5 +88,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "7ea40af3b631f8a5a0bf11ef634e813be1aec69f231d4e786b7b1e121f1c2c26"
+  "source_hash": "b743319d6a2f1f4bc3bef2d3bbc980c4a84919026f34bfa7737aab1949ddcfae"
 }
