@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Aligned dataset_description.json Name and README.md H1 verbatim to upstream Zenodo 1421347 title.
+
 1.0.1	2026-12-20
   - Added the PsyArXiv preprint DOI (10.31234/osf.io/gjtda) to ReferencesAndLinks; clarified the README with the 40-participant, 80-recording, 62/64-channel, 1000 Hz, and 54673-marker counts and a directory layout matching the files on disk.
 1.0.0	2026-12-15

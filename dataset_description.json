@@ -1,5 +1,5 @@
 {
-  "Name": "Visual-Scene and Auditory-Linguistic N400 Study: Raw BrainVision Scalp EEG Recordings",
+  "Name": "Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -24,7 +24,7 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "All participants had given informed consent according to protocols approved by the local ethics committee (Draschkow et al., 2018, Neuropsychologia, doi:10.1016/j.neuropsychologia.2018.09.016; PsyArXiv preprint doi:10.31234/osf.io/gjtda)."
   ]
