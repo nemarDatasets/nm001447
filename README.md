@@ -1,7 +1,7 @@
 # Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study
 
 ## Overview
-This BIDS `raw` electroencephalography (`EEG`) dataset contains all **80** unprocessed continuous BrainVision (`.eeg`/`.vhdr`/`.vmrk`) scalp EEG recordings (**37.40 hours** header-measured duration; sampling rates: 1000 Hz; channel counts: 62, 64; **54673** marker events across `task-sentence` (40 runs), `task-visualscene` (40 runs)) from all **40** participants in the visual-scene and auditory-linguistic N300/N400 semantic consistency study by Draschkow, Heikel, Võ, Fiebach, and Sassenhagen (2018).
+This BIDS `raw` electroencephalography (`EEG`) dataset contains all **80** unprocessed continuous BrainVision (`.eeg`/`.vhdr`/`.vmrk`) scalp EEG recordings (**37.40 hours** header-measured duration; sampling rates: 1000 Hz; channel counts: 62 (60 EEG + 2 EOG) and 64 (62 EEG + 2 EOG); **54673** marker events across `task-sentence` (40 runs), `task-visualscene` (40 runs)) from all **40** participants in the visual-scene and auditory-linguistic N300/N400 semantic consistency study by Draschkow, Heikel, Võ, Fiebach, and Sassenhagen (2018).
 
 ## Upstream Source Citation & Rights
 - **Upstream title**: Electroencephalography dataset from a visual-scene and auditory-linguistic N400 study

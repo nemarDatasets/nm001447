@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Documented EOG auxiliary channels in README.md (60 EEG + 2 EOG and 62 EEG + 2 EOG).
+
 1.0.2	2026-12-21
   - Aligned dataset_description.json Name and README.md H1 verbatim to upstream Zenodo 1421347 title.
 
