@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Visual-Scene and Auditory-Linguistic N400 Study: Raw BrainVision Scalp EEG Recordings",
-  "description": "Raw BrainVision scalp EEG recordings from 40 participants performing two tasks: a visual-scene task and an auditory sentence task, designed to examine N300 and N400 semantic incongruity effects. The dataset contains 80 continuous recordings (about 37.4 hours) sampled at 1000 Hz, with event markers, in BIDS format. It supports investigation of whether object-scene and linguistic semantic processing rely on distinct neural processes.",
-  "methods_description": "Continuous scalp EEG was recorded with BrainVision amplifiers at 1000 Hz using 62 or 64 channels. Each of the 40 participants completed a sentence (auditory-linguistic) task and a visual-scene task. Event markers were converted to BIDS events files, and the recordings were anonymized.",
+  "title": "Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study",
+  "description": "Raw BIDS-formatted scalp EEG recordings from 40 participants performing a visual-scene task and an auditory sentence task, designed to compare the N300 and N400 semantic incongruity effects. The dataset includes 80 continuous BrainVision recordings (about 37 hours) with event markers, channel information, and participant metadata. It supports investigation of whether object-scene and linguistic semantic processing rely on distinct neural processes.",
+  "methods_description": "Continuous scalp EEG was recorded with BrainVision amplifiers at 1000 Hz using 62 or 64 channels, during two tasks per participant (task-sentence and task-visualscene). Data were converted to BIDS with anonymized participant identifiers and timestamps. Participants gave informed consent under local ethics committee approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,7 @@
       "term": "scene processing"
     },
     {
-      "term": "language comprehension"
+      "term": "sentence comprehension"
     },
     {
       "term": "Electroencephalography",
@@ -88,5 +88,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "4e3a9e1646eb57cd797f2fc92b55ef534937543313fa1d2584561be4e236a73c"
+  "source_hash": "7ea40af3b631f8a5a0bf11ef634e813be1aec69f231d4e786b7b1e121f1c2c26"
 }
