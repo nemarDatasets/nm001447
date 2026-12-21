@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001447-blue)](https://doi.org/10.82901/nemar.nm001447)
+
 # Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study
 
 ## Overview
